@@ -1,0 +1,12 @@
+{
+  "name": "focus-design-system",
+  "private": true,
+  "description": "Focus design tokens, documentation site, and HTML prototype.",
+  "type": "module",
+  "scripts": {
+    "build:tokens": "node scripts/build-tokens.mjs",
+    "build:site": "node scripts/build-site.mjs",
+    "build": "node scripts/build-tokens.mjs && node scripts/build-site.mjs",
+    "preview": "node scripts/build-tokens.mjs && node scripts/build-site.mjs && node scripts/preview.mjs"
+  }
+}

@@ -1,0 +1,39 @@
+<p class="eyebrow">Spacing, radius, materials</p>
+<h1>Spacing, radius, and materials</h1>
+<p class="lede">An 8-point space scale, six corner radii, and translucent materials. Bigger surfaces get a stronger blur and a deeper shadow. A light translucent layer never sits on another.</p>
+
+<h2>Space</h2>
+<p class="muted">Use these for padding and gaps. The real app should prefer <code>rem</code> so it can follow the system text size. These mocks are a fixed window, so the tokens are in pixels.</p>
+{{SPACE}}
+
+<h2>Radius</h2>
+{{RADIUS}}
+
+<h2>Materials</h2>
+<p>Sidebar, bars, the widget, menus, and the sheet are <code>backdrop-filter</code> layers. The scrim is for a modal task. A parallel panel stays translucent and does not dim the room.</p>
+<p class="muted">With <code>prefers-reduced-transparency: reduce</code>, these surfaces go opaque. With <code>prefers-contrast: more</code>, they pick up a solid hairline.</p>
+<div class="wallpaper" data-materials>
+  <article class="mat" style="background:var(--focus-material-sidebar);backdrop-filter:blur(var(--focus-blur-sidebar)) saturate(180%)">
+    <span class="eyebrow">Sidebar</span>
+    <strong>40px</strong>
+    <code>--focus-blur-sidebar</code>
+  </article>
+  <article class="mat" style="background:var(--focus-material-bar);backdrop-filter:blur(var(--focus-blur-bar)) saturate(180%)">
+    <span class="eyebrow">Player bar</span>
+    <strong>30px</strong>
+    <code>--focus-blur-bar</code>
+  </article>
+  <article class="mat" style="background:var(--focus-material-widget);backdrop-filter:blur(var(--focus-blur-widget-pill)) saturate(180%)">
+    <span class="eyebrow">Widget pill</span>
+    <strong>24px</strong>
+    <code>--focus-blur-widget-pill</code>
+  </article>
+  <article class="mat thick" style="background:var(--focus-material-sheet);backdrop-filter:blur(var(--focus-blur-sheet)) saturate(180%)">
+    <span class="eyebrow">Sheet and menu</span>
+    <strong>44px</strong>
+    <code>--focus-blur-sheet</code>
+  </article>
+</div>
+<ul class="blur-list">
+  {{BLUR}}
+</ul>

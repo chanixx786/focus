@@ -1,0 +1,51 @@
+<p class="eyebrow">Motion</p>
+<h1>Motion</h1>
+<p class="lede">Springs, not timelines. Damping ratio <code>1.0</code> settles with no bounce. <code>0.8</code> is only for a flick or a sheet. Response is how quickly the value reaches the target, in seconds. It is not a duration.</p>
+<p>The formula used here and in the prototype is <code>k = (2π / response)²</code> and <code>c = 4πζ / response</code>, with mass 1. Every demo starts from the value on screen and can be retargeted mid-flight.</p>
+<p class="muted">With <code>prefers-reduced-motion: reduce</code>, travel becomes a short fade. Press feedback becomes an opacity change. Dragging still tracks the pointer, because that movement is yours.</p>
+
+<h2>Springs</h2>
+<p class="muted">Play runs the dot to the far end. Play again while it is moving and it reverses from the current position and velocity.</p>
+<div class="table-wrap">
+<table class="spring-table">
+  <thead><tr><th>Token</th><th>Damping</th><th>Response</th><th>Used for</th><th>Demo</th><th></th></tr></thead>
+  <tbody>
+    {{MOTION}}
+  </tbody>
+</table>
+</div>
+
+<h2>Widget</h2>
+<p>Drag from the point you grabbed. At the edge the pill resists, then springs back. On release, the resting point is projected from your velocity and the pill snaps to the nearest corner or edge. A flick toward a corner reaches that corner. Grab it while it is still moving and it follows your hand.</p>
+<div class="stage" data-demo="widget">
+  <div class="pill" tabindex="0" role="application" aria-roledescription="draggable widget" aria-label="Orbi widget. Drag to move, or use the arrow keys.">
+    <span class="orbi-swap">
+      <img class="for-dark" src="orbi/reversed/svg/orbi-idle.svg" alt="" width="36" height="36">
+      <img class="for-light" src="orbi/mono/svg/orbi-idle.svg" alt="" width="36" height="36">
+    </span>
+    <span class="num">18:42</span>
+  </div>
+  <p class="readout" data-readout>Snapped · bottom-left</p>
+</div>
+<p class="hint">Arrow keys send the pill to that edge. Escape does nothing here. The product widget remembers its corner. This demo does not.</p>
+
+<h2>Sheet</h2>
+<p>The sheet comes down from the toolbar and leaves the same way. Drag the grabber. Pull past halfway, or flick downward, and it closes. Pull it back before it finishes and it follows.</p>
+<div class="sheet-stage" data-demo="sheet">
+  <button type="button" class="btn primary" data-sheet-open>Timer settings</button>
+  <div class="sheet" data-sheet hidden>
+    <div class="grabber" data-grabber role="slider" tabindex="0" aria-label="Sheet grabber" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"></div>
+    <p class="sheet-kicker">Timer</p>
+    <p>Focus, short break, and long break. Drag down to close, or press Escape.</p>
+  </div>
+</div>
+
+<h2>Press</h2>
+<p>Feedback is on pointer-down, not on click. The scale eases back in 100ms. Reduced motion drops the scale and fades the control instead.</p>
+<div class="cluster">
+  <button type="button" class="btn primary">Pause</button>
+  <button type="button" class="btn ghost">Pop out widget</button>
+  <button type="button" class="icon-btn" aria-label="Play">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5-11-6.5z"/></svg>
+  </button>
+</div>

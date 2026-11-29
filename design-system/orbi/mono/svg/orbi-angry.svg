@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<ellipse cx="256" cy="440" rx="112" ry="11" fill="#1B1220" opacity="0.1"/>
+<g transform="translate(0 0) translate(256 420) scale(1.000 1.000) translate(-256 -420)">
+<circle cx="256" cy="250" r="170" fill="#1B1220"/>
+<defs><clipPath id="w"><path d="M138 198 C138 220.1 246 238 256 238 C266 238 374 220.1 374 198 C374 247.7 321.2 288 256 288 C190.8 288 138 247.7 138 198Z"/></clipPath></defs><path d="M138 198 C138 220.1 246 238 256 238 C266 238 374 220.1 374 198 C374 247.7 321.2 288 256 288 C190.8 288 138 247.7 138 198Z" fill="#FFFFFF"/><g clip-path="url(#w)"><circle cx="226" cy="254" r="21" fill="#1B1220"/><circle cx="286" cy="254" r="21" fill="#1B1220"/></g>
+</g>
+<path transform="rotate(0 420 92.0)" d="M426 86.0 q8 -2 10 -14" stroke="#1B1220" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path transform="rotate(90 420 92.0)" d="M426 86.0 q8 -2 10 -14" stroke="#1B1220" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path transform="rotate(180 420 92.0)" d="M426 86.0 q8 -2 10 -14" stroke="#1B1220" stroke-width="7" stroke-linecap="round" fill="none"/>
+<path transform="rotate(270 420 92.0)" d="M426 86.0 q8 -2 10 -14" stroke="#1B1220" stroke-width="7" stroke-linecap="round" fill="none"/>
+</svg>

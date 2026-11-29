@@ -1,0 +1,20 @@
+<p class="eyebrow">Colour</p>
+<h1>Colour</h1>
+<p class="lede">Apple’s system palette. Dark is the working appearance. Light uses the same roles, with label colours chosen so small text stays readable. Short-break text in light mode is <code>#248A3D</code>.</p>
+<p>The sidebar control writes <code>data-theme</code> on the page. Choose System to clear it and follow <code>prefers-color-scheme</code>. Semantic tokens below the primitives follow that choice. The Dark and Light libraries are pinned, so both are visible at once.</p>
+<p class="muted">Click a chip to copy the hex. Click the token name to copy the CSS variable.</p>
+
+<h2>On this theme</h2>
+<p class="muted">These chips read the live custom properties, so they change with the toggle.</p>
+{{LIVE}}
+
+<h2>Primitives</h2>
+{{PRIMITIVES}}
+
+<h2>Dark</h2>
+<p class="muted">Pinned as <code>--focus-dark-*</code>. The switching name, <code>--focus-bg-window</code> and the rest, is what components should use.</p>
+{{DARK}}
+
+<h2>Light</h2>
+<p class="muted">Pinned as <code>--focus-light-*</code>. Light-mode system blue <code>#007AFF</code> on white is about 4.0:1, short of AA for small text. Body copy in this site uses <code>#0040DD</code> (<code>--focus-blue-light-strong</code>) for links. The swatches still show the token as specified.</p>
+{{LIGHT}}

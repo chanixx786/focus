@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<ellipse cx="256" cy="440" rx="112" ry="11" fill="#FFFFFF" opacity="0.16"/>
+<g transform="translate(0 0) translate(256 420) scale(1.000 1.000) translate(-256 -420)">
+<circle cx="256" cy="250" r="170" fill="#FFFFFF"/>
+<circle cx="256" cy="250" r="167.5" fill="none" stroke="#CFCBD6" stroke-width="5"/>
+<defs><clipPath id="w"><path d="M150 266 C150 231.8 206 204 256 204 C306 204 362 231.8 362 266 C362 277 326 286 256 286 C186 286 150 277 150 266Z"/></clipPath></defs><path d="M150 266 C150 231.8 206 204 256 204 C306 204 362 231.8 362 266 C362 277 326 286 256 286 C186 286 150 277 150 266Z" fill="#1B1220"/><g clip-path="url(#w)"><circle cx="232" cy="258" r="22" fill="#FFFFFF"/><circle cx="280" cy="258" r="22" fill="#FFFFFF"/></g>
+</g>
+<path d="M186 318.0 q-10 16 0 23 q10 -7 0 -23Z" fill="#B9B5C2"/>
+</svg>

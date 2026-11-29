@@ -1,0 +1,81 @@
+<p class="eyebrow">Desktop app · Apple palette · Fluid interfaces</p>
+<div class="hero">
+  <div>
+    <h1>Focus</h1>
+    <p class="lede">A floating desk for deep work. A Pomodoro timer, ambient sound, and a music player, with an always-on-top widget whose face is Orbi.</p>
+    <div class="cluster">
+      <a class="btn primary" href="prototype/index.html">Open the prototype</a>
+      <a class="btn ghost" href="motion.html">See the springs</a>
+    </div>
+  </div>
+  <div class="hero-faces" aria-hidden="true">
+    <span class="orbi-swap face">
+      <img class="for-dark" src="orbi/reversed/svg/orbi-idle.svg" alt="" width="96" height="96">
+      <img class="for-light" src="orbi/mono/svg/orbi-idle.svg" alt="" width="96" height="96">
+    </span>
+    <span class="orbi-swap face">
+      <img class="for-dark" src="orbi/reversed/svg/orbi-happy.svg" alt="" width="96" height="96">
+      <img class="for-light" src="orbi/mono/svg/orbi-happy.svg" alt="" width="96" height="96">
+    </span>
+    <span class="orbi-swap face">
+      <img class="for-dark" src="orbi/reversed/svg/orbi-wink.svg" alt="" width="96" height="96">
+      <img class="for-light" src="orbi/mono/svg/orbi-wink.svg" alt="" width="96" height="96">
+    </span>
+  </div>
+</div>
+
+<ul class="facts">
+  <li><strong>2</strong><span>Colour modes, Apple system palette</span></li>
+  <li><strong>8</strong><span>Springs, damping and response</span></li>
+  <li><strong>6</strong><span>Original ambient loops</span></li>
+  <li><strong>12</strong><span>Orbi expressions, two ink sets</span></li>
+</ul>
+
+<h2>What’s here</h2>
+<p class="muted">Everything in this site is generated from the files in <code>design-system/</code>. No Figma seat, no login.</p>
+<div class="link-grid">
+  <a class="link-card" href="colour.html"><span class="eyebrow">Colour</span><strong>Dark and light</strong><span>Click a swatch to copy the hex or the token name.</span></a>
+  <a class="link-card" href="typography.html"><span class="eyebrow">Type</span><strong>SF Pro, size-specific tracking</strong><span>Display through caption. Inter stands in where SF Pro isn’t installed.</span></a>
+  <a class="link-card" href="foundations.html"><span class="eyebrow">Foundations</span><strong>Space, radius, materials</strong><span>An 8-point scale, corner radii, and translucent layers.</span></a>
+  <a class="link-card" href="motion.html"><span class="eyebrow">Motion</span><strong>Springs you can grab</strong><span>Drag the widget, pull the sheet, play each spring.</span></a>
+  <a class="link-card" href="components.html"><span class="eyebrow">Components</span><strong>Controls</strong><span>Buttons, segments, switches, and sliders, with press feedback on pointer-down.</span></a>
+  <a class="link-card" href="orbi.html"><span class="eyebrow">Orbi</span><strong>The mascot</strong><span>Mono for light surfaces. Reversed for the dark widget. SVG downloads.</span></a>
+  <a class="link-card" href="sounds.html"><span class="eyebrow">Sound</span><strong>Six loops</strong><span>Rain, window, thunder, forest, ocean, fireplace. Play or download.</span></a>
+  <a class="link-card" href="screens.html"><span class="eyebrow">Screens</span><strong>The product frames</strong><span>Timer, sounds, music, settings, widget, light theme, sheet.</span></a>
+</div>
+
+<h2>How to use the tokens</h2>
+<p>Dark is the default. Set <code>data-theme</code> to force a mode, or leave it off and the page follows <code>prefers-color-scheme</code>. The control in the sidebar does this for the site itself.</p>
+<pre><code>&lt;link rel="stylesheet" href="css/focus-tokens.css"&gt;
+
+&lt;html data-theme="dark"&gt;
+  &lt;button class="play"&gt;Pause&lt;/button&gt;
+&lt;/html&gt;
+
+.play {
+  background: var(--focus-accent-default);
+  color: var(--focus-control-thumb);
+  border-radius: var(--focus-radius-full);
+}</code></pre>
+<p class="muted">Pinned names such as <code>--focus-light-break-text</code> stay put when the theme changes. Use those when a specimen must show a specific mode. JSON and a <code>window.FOCUS_TOKENS</code> bundle sit next to the CSS.</p>
+
+<h2>Principles that shaped it</h2>
+<p>The interface follows the team’s Apple fluid-interface notes. Motion starts from the value on screen, keeps the pointer’s velocity, and can be grabbed halfway. The full write-up is in the repo at <code>design-system/docs/DESIGN-NOTES.md</code>, and <a href="notes/DESIGN-NOTES.md">on this site</a>.</p>
+<div class="table-wrap">
+<table>
+  <thead><tr><th>Principle</th><th>In Focus</th></tr></thead>
+  <tbody>
+    <tr><td>Response</td><td>Controls react on pointer-down. Press scale is 0.97, with no delay on the way in.</td></tr>
+    <tr><td>Direct manipulation</td><td>The widget and the sheet track the pointer 1:1 from the grab point.</td></tr>
+    <tr><td>Interruptibility</td><td>Springs retarget from the on-screen value. A moving widget can be caught.</td></tr>
+    <tr><td>Springs</td><td>Damping ratio and response, not a fixed duration. Bounce only after a flick.</td></tr>
+    <tr><td>Materials</td><td>Heavier blur on larger surfaces. Content scrolls under the player bar.</td></tr>
+    <tr><td>Reduced motion</td><td>Cross-fades instead of travel. No scale, no blur, no overshoot.</td></tr>
+  </tbody>
+</table>
+</div>
+
+<figure class="board">
+  <img src="images/overview.png" alt="Overview board of the Focus screens: timer, sounds, music, settings, widget, light theme, sheet, and style guide.">
+  <figcaption>The screen set. Open any frame on the <a href="screens.html">screens</a> page.</figcaption>
+</figure>

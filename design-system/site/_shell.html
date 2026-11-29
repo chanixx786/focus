@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="{{DESCRIPTION}}">
+<title>{{TITLE}}</title>
+<link rel="icon" href="orbi/mono/svg/orbi-favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,200..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/focus-tokens.css">
+<link rel="stylesheet" href="site.css">
+<script>
+try {
+  var stored = localStorage.getItem('focus-ds-theme');
+  if (stored === 'light' || stored === 'dark') document.documentElement.setAttribute('data-theme', stored);
+  else if (stored === 'system') document.documentElement.removeAttribute('data-theme');
+} catch (error) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="app">
+  <aside class="sidebar">
+    <a class="brand" href="index.html">
+      <span class="brand-mark orbi-swap">
+        <img class="for-dark" src="orbi/reversed/svg/orbi-idle.svg" alt="" width="36" height="36">
+        <img class="for-light" src="orbi/mono/svg/orbi-idle.svg" alt="" width="36" height="36">
+      </span>
+      <span>
+        <span class="brand-name">Focus</span>
+        <span class="brand-sub">Design system</span>
+      </span>
+    </a>
+    <nav class="nav" aria-label="Design system">
+      {{NAV}}
+    </nav>
+    <div class="side-foot">
+      <a class="proto-link" href="prototype/index.html">Prototype</a>
+      <div class="theme" data-choice="dark" role="radiogroup" aria-label="Colour theme">
+        <span class="theme-thumb" aria-hidden="true"></span>
+        <button type="button" role="radio" data-theme-value="system" aria-checked="false">System</button>
+        <button type="button" role="radio" data-theme-value="dark" aria-checked="true">Dark</button>
+        <button type="button" role="radio" data-theme-value="light" aria-checked="false">Light</button>
+      </div>
+    </div>
+  </aside>
+  <div class="content">
+    <main id="main" class="wrap">
+      {{CONTENT}}
+    </main>
+    <footer class="wrap foot">
+      <p>Focus design system. Tokens, Orbi, sounds, and the prototype ship in the repo. Published at <a href="https://chanixx786.github.io/focus/">chanixx786.github.io/focus</a>.</p>
+    </footer>
+  </div>
+</div>
+<div class="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+</body>
+</html>
