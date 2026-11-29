@@ -1,0 +1,362 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Focus is a Windows desktop app for staying focused: a Pomodoro timer, ambient sound, and music in one window, with the Orbi widget always on top. The Windows build is not published yet.">
+<meta name="theme-color" content="#1E1E1E">
+<title>Focus — the timer stays on top</title>
+<link rel="icon" href="../design-system/orbi/mono/svg/orbi-favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../design-system/css/focus-tokens.css">
+<link rel="stylesheet" href="landing.css">
+<script>
+try {
+  var storedTheme = localStorage.getItem("focus-landing-theme");
+  if (storedTheme === "light" || storedTheme === "dark") {
+    document.documentElement.setAttribute("data-theme", storedTheme);
+  }
+} catch (error) {}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#top">
+    <span class="brand-mark" data-orbi="idle"></span>
+    <span class="brand-name">Focus</span>
+  </a>
+  <nav class="site-nav" id="site-nav" aria-label="Page">
+    <a href="#session">Session</a>
+    <a href="#widget">Orbi</a>
+    <a href="#sounds">Sounds</a>
+    <a href="#music">Music</a>
+    <a href="#screens">Screens</a>
+    <a href="#download">Download</a>
+  </nav>
+  <div class="nav-tools">
+    <button type="button" class="text-btn" id="theme" aria-pressed="true" aria-label="Switch to light theme">Light</button>
+    <button type="button" class="menu-btn" id="menu" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <a class="btn btn-primary nav-cta" data-release-link href="https://github.com/chanixx786/focus/releases" aria-label="Windows build coming soon">Coming soon</a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top" aria-labelledby="hero-title">
+    <div class="hero-top">
+      <h1 id="hero-title">The timer stays on top of the work.</h1>
+      <div class="hero-copy">
+        <p>Focus is a Windows desktop app for staying focused. A Pomodoro timer, ambient sound, and a music player share one window. Orbi, a small widget, floats above the other windows and keeps the session in sight.</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" data-download href="https://github.com/chanixx786/focus/releases" aria-describedby="hero-download-note">Windows build coming soon</a>
+          <a class="btn btn-quiet" href="#session">See the session</a>
+        </div>
+        <p class="fine" id="hero-download-note">No installer is published yet. This opens the GitHub releases page.</p>
+      </div>
+    </div>
+
+    <div class="stage" id="stage">
+      <div class="screen-frame" id="screen-frame">
+        <img class="only-dark" src="../design-system/screens/01-main-timer.png" width="2592" height="1752" alt="The Focus window during a focus session. The ring reads 18:42, session 2 of 4, with Rain and Fireplace in the mixer." fetchpriority="high">
+        <img class="only-light" src="../design-system/screens/06-main-light.png" width="2592" height="1752" alt="The Focus window in the light theme during a short break. The ring reads 3:47 of 5:00." loading="lazy">
+      </div>
+      <div class="taskbar" aria-hidden="true">
+        <span class="task-os">Windows</span>
+        <span class="task-app"><span class="task-mark" data-orbi="idle"></span> Focus</span>
+        <span class="task-clock">10:23</span>
+      </div>
+      <div class="pill" id="pill" tabindex="0" role="group" data-state="focus" aria-label="Orbi widget sample, Focus, 18:42. Drag to move it, or press an arrow key to send it to a corner.">
+        <span class="pill-face" data-orbi="live"></span>
+        <span class="pill-time">18:42</span>
+        <span class="pill-copy">
+          <span class="pill-mode">Focus</span>
+          <span class="pill-session">Session 2 of 4</span>
+        </span>
+        <span class="pill-pause" aria-hidden="true">
+          <svg class="icon" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+        </span>
+      </div>
+    </div>
+    <p class="stage-note"><span id="snap-readout">Snapped · bottom-right</span>. Drag Orbi, or focus it and use the arrow keys. A throw settles on the nearest corner.</p>
+  </section>
+
+  <section class="block" id="session" aria-labelledby="session-title">
+    <div class="wrap">
+      <h2 id="session-title">Focus, a short break, a long break.</h2>
+      <p class="lede">Pause, resume, restart, or stop. The session shows its progress and can move to the next phase on its own. The lengths are yours to set. The frames in the design use 25 minutes of focus, 5 of short break, and 15 of long break.</p>
+      <div class="phases" aria-hidden="true">
+        <p class="phase phase-focus">
+          <span class="phase-time">25:00</span>
+          <span class="phase-name">Focus</span>
+        </p>
+        <div class="phase-rest">
+          <p class="phase phase-break">
+            <span class="phase-time">5:00</span>
+            <span class="phase-name">Short break</span>
+          </p>
+          <p class="phase phase-long">
+            <span class="phase-time">15:00</span>
+            <span class="phase-name">Long break</span>
+          </p>
+        </div>
+      </div>
+      <ol class="steps">
+        <li>
+          <h3>Set the lengths</h3>
+          <p>Focus, short break, and long break. Sliders in Settings and on the timer sheet change them, including while a session is up.</p>
+        </li>
+        <li>
+          <h3>Start the block</h3>
+          <p>The ring keeps the time. When it ends, the next phase can start on its own.</p>
+        </li>
+        <li>
+          <h3>Leave Orbi up</h3>
+          <p>The widget stays on top of the other windows, wherever you left it.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block" id="widget" aria-labelledby="widget-title">
+    <div class="wrap orbi-layout">
+      <div>
+        <h2 id="widget-title">Orbi stays on top.</h2>
+        <p class="lede">The widget shows a compact timer and opens on hover, with the session, the sounds, and the player. Drag it. Past the edge of the screen it resists, then springs to the nearest corner and remembers that place. You can minimize it or hide it.</p>
+        <p>The face follows the timer: focusing, break, paused, and done.</p>
+        <div class="states" role="radiogroup" aria-label="Orbi expression">
+          <label class="state" data-state="focus">
+            <input type="radio" name="orbi" value="focus" checked>
+            <span class="state-face" data-orbi="focus"></span>
+            <span>Focusing</span>
+          </label>
+          <label class="state" data-state="break">
+            <input type="radio" name="orbi" value="break">
+            <span class="state-face" data-orbi="break"></span>
+            <span>Break</span>
+          </label>
+          <label class="state" data-state="paused">
+            <input type="radio" name="orbi" value="paused">
+            <span class="state-face" data-orbi="paused"></span>
+            <span>Paused</span>
+          </label>
+          <label class="state" data-state="done">
+            <input type="radio" name="orbi" value="done">
+            <span class="state-face" data-orbi="done"></span>
+            <span>Done</span>
+          </label>
+        </div>
+      </div>
+      <figure class="orbi-figure" id="orbi-stage" data-scene="static">
+        <div class="orbi-visual">
+          <div class="fallback" data-orbi="live"></div>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <figcaption id="orbi-caption">Focusing. The visor narrows and the pupils sit low.</figcaption>
+        <p class="tilt-note">Move the pointer to tilt Orbi.</p>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="sounds" aria-labelledby="sounds-title">
+    <div class="wrap">
+      <h2 id="sounds-title">Loops you can mix.</h2>
+      <p class="lede">Each loop has its own volume. Play them together, or one at a time. Nothing starts until you press play.</p>
+      <p>Rain, Thunderstorm, and Ocean are the three named in the product notes. Rain on window, Forest, and Fireplace are in the design as well, and those recordings are here too.</p>
+      <div class="mixer">
+        <div class="mix mix-master">
+          <p class="mix-name" id="master-label">Master</p>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="master">Master volume</label>
+            <input id="master" type="range" min="0" max="100" value="72">
+            <span class="mix-pct" aria-hidden="true">72</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="rain" aria-pressed="false" aria-label="Play Rain" data-play-label="Play Rain" data-pause-label="Pause Rain">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Rain</p>
+              <p class="mix-note">Steady rainfall on leaves</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-rain">Rain volume</label>
+            <input id="vol-rain" data-volume="rain" type="range" min="0" max="100" value="60">
+            <span class="mix-pct" aria-hidden="true">60</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="window" aria-pressed="false" aria-label="Play Rain on window" data-play-label="Play Rain on window" data-pause-label="Pause Rain on window">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Rain on window</p>
+              <p class="mix-note">Droplets on glass, close and soft</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-window">Rain on window volume</label>
+            <input id="vol-window" data-volume="window" type="range" min="0" max="100" value="40">
+            <span class="mix-pct" aria-hidden="true">40</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="thunder" aria-pressed="false" aria-label="Play Thunderstorm" data-play-label="Play Thunderstorm" data-pause-label="Pause Thunderstorm">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Thunderstorm</p>
+              <p class="mix-note">Distant, rolling thunder</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-thunder">Thunderstorm volume</label>
+            <input id="vol-thunder" data-volume="thunder" type="range" min="0" max="100" value="30">
+            <span class="mix-pct" aria-hidden="true">30</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="forest" aria-pressed="false" aria-label="Play Forest" data-play-label="Play Forest" data-pause-label="Pause Forest">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Forest</p>
+              <p class="mix-note">Birdsong and rustling leaves</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-forest">Forest volume</label>
+            <input id="vol-forest" data-volume="forest" type="range" min="0" max="100" value="50">
+            <span class="mix-pct" aria-hidden="true">50</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="waves" aria-pressed="false" aria-label="Play Ocean waves" data-play-label="Play Ocean waves" data-pause-label="Pause Ocean waves">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Ocean waves</p>
+              <p class="mix-note">Slow tide on a sandy shore</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-waves">Ocean waves volume</label>
+            <input id="vol-waves" data-volume="waves" type="range" min="0" max="100" value="45">
+            <span class="mix-pct" aria-hidden="true">45</span>
+          </div>
+        </div>
+        <div class="mix">
+          <div class="mix-main">
+            <button type="button" class="play" data-play="fire" aria-pressed="false" aria-label="Play Fireplace" data-play-label="Play Fireplace" data-pause-label="Pause Fireplace">
+              <svg class="icon icon-play" viewBox="0 0 24 24"><path fill="currentColor" d="M8 5.6v12.8a1 1 0 0 0 1.52.85l10.3-6.4a1 1 0 0 0 0-1.7L9.52 4.75A1 1 0 0 0 8 5.6z"/></svg>
+              <svg class="icon icon-pause" viewBox="0 0 24 24"><path fill="currentColor" d="M7 5h3.2v14H7zm6.8 0H17v14h-3.2z"/></svg>
+            </button>
+            <div>
+              <p class="mix-name">Fireplace</p>
+              <p class="mix-note">Crackling logs, warm and low</p>
+            </div>
+          </div>
+          <div class="mix-vol">
+            <label class="visually-hidden" for="vol-fire">Fireplace volume</label>
+            <input id="vol-fire" data-volume="fire" type="range" min="0" max="100" value="35">
+            <span class="mix-pct" aria-hidden="true">35</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="music" aria-labelledby="music-title">
+    <div class="wrap music-layout">
+      <figure class="music-figure">
+        <img src="../design-system/screens/03-music.png" width="2592" height="1752" alt="The Focus music player, with a playlist, transport controls, and Slowed, Reverb, and Fast." loading="lazy">
+        <figcaption>The player in the design: playlists, local files, and the effect controls.</figcaption>
+      </figure>
+      <div>
+        <h2 id="music-title">The player is in the window.</h2>
+        <p class="lede">Playlists, play and pause, previous and next, volume, repeat, and shuffle. You can add your own files.</p>
+        <p>Slowed, Reverb, and Fast sit on the player. In the prototype they are controls only. They do not process the audio yet.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="block" id="screens" aria-labelledby="screens-title">
+    <div class="wrap-wide">
+      <div class="reel-head">
+        <div>
+          <h2 id="screens-title">The window, as designed.</h2>
+          <p class="lede">These are the rendered frames. They are not a redraw. The <a href="../design-system/prototype/index.html">prototype</a> is the clickable version of the same UI.</p>
+        </div>
+        <div class="reel-controls">
+          <button type="button" class="icon-btn" id="reel-prev" aria-label="Previous screen">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M14.5 6.5 L9 12 L14.5 17.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <button type="button" class="icon-btn" id="reel-next" aria-label="Next screen">
+            <svg class="icon" viewBox="0 0 24 24"><path d="M9.5 6.5 L15 12 L9.5 17.5" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="reel" id="reel" tabindex="0" aria-label="Product screens">
+        <figure class="slide">
+          <img src="../design-system/screens/01-main-timer.png" width="2592" height="1752" alt="Focus timer during a focus session, with the session plan beside the ring." loading="lazy">
+          <figcaption>Timer. Focus, short break, and long break, with the plan beside the ring.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="../design-system/screens/02-sounds.png" width="2592" height="1752" alt="Ambient sounds in Focus, with a volume slider for each loop." loading="lazy">
+          <figcaption>Sounds. Each loop has its own volume. The design shows six.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="../design-system/screens/03-music.png" width="2592" height="1752" alt="Music library in Focus, including a local file and the effect controls." loading="lazy">
+          <figcaption>Music. A library, your own files, and Slowed, Reverb, and Fast.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="../design-system/screens/04-settings-timer.png" width="2592" height="1752" alt="Focus settings for timer lengths, the floating widget, and appearance." loading="lazy">
+          <figcaption>Settings. Lengths, the floating widget, and light or dark.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="../design-system/screens/07-timer-sheet.png" width="2592" height="1752" alt="The timer settings sheet open over the Focus window." loading="lazy">
+          <figcaption>The timer sheet. Lengths can change while the session is on screen.</figcaption>
+        </figure>
+        <figure class="slide">
+          <img src="../design-system/screens/06-main-light.png" width="2592" height="1752" alt="Focus in the light theme during a short break." loading="lazy">
+          <figcaption>Light theme. The same window, on a short break.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="block download" id="download" aria-labelledby="download-title">
+    <div class="wrap">
+      <h2 id="download-title">Windows build coming soon.</h2>
+      <p class="lede">Nothing has been released. There is no version, installer, file size, date, or system requirement to list. When a Windows build exists, it will be attached to the GitHub releases page.</p>
+      <p data-download-meta hidden></p>
+      <a class="btn btn-primary" data-download href="https://github.com/chanixx786/focus/releases">Windows build coming soon</a>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="foot-name">Focus</p>
+    <p class="foot-line">A Windows desktop app for staying focused. Timer, sound, and music in one window, with Orbi on top.</p>
+    <ul class="foot-links">
+      <li><a href="https://github.com/chanixx786/focus">Repository</a></li>
+      <li><a href="https://chanixx786.github.io/focus/">Design system</a></li>
+      <li><a href="../design-system/prototype/index.html">Prototype</a></li>
+      <li><a data-release-link href="https://github.com/chanixx786/focus/releases">Releases</a></li>
+    </ul>
+  </div>
+</footer>
+<script type="module" src="landing.js"></script>
+</body>
+</html>
