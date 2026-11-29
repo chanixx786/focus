@@ -1,0 +1,56 @@
+<p class="eyebrow">Sound</p>
+<h1>Sounds</h1>
+<p class="lede">Six original ambient loops, synthesised in code for Focus. No field recordings, sample libraries, or generated-audio services. The team owns them. OGG is the gapless loop. MP3 is there for anything that won’t play Vorbis.</p>
+<p>Each loop is 48 kHz stereo, about −21 LUFS, true peak at or under −2.3 dBTP. MP3 adds a few milliseconds of encoder padding, so a gapless loop should use the OGG, or Web Audio with <code>loopEnd</code> set to the buffer length. The prototype does the latter.</p>
+<p class="muted">Players load on press, not with the page. Downloads are the same files as <code>design-system/sounds/</code>.</p>
+
+<div class="sound-list">
+  <article class="sound">
+    <header><h2>Rain</h2><span class="muted">45 s · steady rainfall on leaves</span></header>
+    <audio controls loop preload="none"><source src="sounds/rain.ogg" type="audio/ogg"><source src="sounds/rain.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/rain.ogg" download>OGG</a><a href="sounds/rain.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Rain on window</h2><span class="muted">45 s · droplets on glass</span></header>
+    <audio controls loop preload="none"><source src="sounds/rain-on-window.ogg" type="audio/ogg"><source src="sounds/rain-on-window.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/rain-on-window.ogg" download>OGG</a><a href="sounds/rain-on-window.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Thunderstorm</h2><span class="muted">60 s</span></header>
+    <audio controls loop preload="none"><source src="sounds/thunderstorm.ogg" type="audio/ogg"><source src="sounds/thunderstorm.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/thunderstorm.ogg" download>OGG</a><a href="sounds/thunderstorm.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Forest</h2><span class="muted">60 s</span></header>
+    <audio controls loop preload="none"><source src="sounds/forest.ogg" type="audio/ogg"><source src="sounds/forest.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/forest.ogg" download>OGG</a><a href="sounds/forest.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Ocean waves</h2><span class="muted">60 s</span></header>
+    <audio controls loop preload="none"><source src="sounds/ocean-waves.ogg" type="audio/ogg"><source src="sounds/ocean-waves.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/ocean-waves.ogg" download>OGG</a><a href="sounds/ocean-waves.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Fireplace</h2><span class="muted">45 s</span></header>
+    <audio controls loop preload="none"><source src="sounds/fireplace.ogg" type="audio/ogg"><source src="sounds/fireplace.mp3" type="audio/mpeg"></audio>
+    <p class="downloads"><a href="sounds/fireplace.ogg" download>OGG</a><a href="sounds/fireplace.mp3" download>MP3</a></p>
+  </article>
+</div>
+
+<h2>Previews</h2>
+<div class="sound-list">
+  <article class="sound">
+    <header><h2>All sounds</h2><span class="muted">About 5 seconds of each, with short crossfades</span></header>
+    <audio controls preload="none" src="sounds/all-sounds-preview.mp3"></audio>
+    <p class="downloads"><a href="sounds/all-sounds-preview.mp3" download>MP3</a></p>
+  </article>
+  <article class="sound">
+    <header><h2>Cabin night</h2><span class="muted">30 s · rain on window, fireplace −5 dB, thunderstorm −9 dB</span></header>
+    <audio controls preload="none" src="sounds/mix-cabin-night.mp3"></audio>
+    <p class="downloads"><a href="sounds/mix-cabin-night.mp3" download>MP3</a></p>
+  </article>
+</div>
+
+<h2>Ownership</h2>
+<p>The loops were written for Focus in November 2026 with deterministic numpy and scipy synthesis: filtered noise, droplets, clicks, tones, and envelopes. A fixed random seed reproduces them. The note that shipped with the files is <a href="sounds/LICENSE-NOTE.txt">LICENSE-NOTE.txt</a>. Specs for level, length, and format are in <a href="sounds/README.txt">README.txt</a>.</p>
+<p class="muted">Those two notes were written when a generator folder sat beside the audio. The files they describe are the ones in this directory. An earlier ElevenLabs reference set is not included and is not licensed for the product.</p>

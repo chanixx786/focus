@@ -1,0 +1,297 @@
+/**
+ * Focus design tokens
+ * Generated from tokens/focus-tokens.dtcg.json — do not edit by hand.
+ * Regenerate: node design-system/scripts/build-tokens.mjs
+ *
+ * Dark is the default. Light follows prefers-color-scheme unless the
+ * document sets data-theme="dark" or data-theme="light".
+ * Pinned names (--focus-dark-* and --focus-light-*) do not switch.
+ */
+:root {
+  color-scheme: dark;
+
+  /* Primitives */
+  --focus-gray-0: #FFFFFF;
+  --focus-gray-100: #F2F2F7;
+  --focus-gray-200: #E5E5EA;
+  --focus-gray-450: #8A8A8E;
+  --focus-gray-500: #98989D;
+  --focus-gray-800: #3A3A3C;
+  --focus-gray-850: #2C2C2E;
+  --focus-gray-900: #1E1E1E;
+  --focus-gray-950: #1C1C1E;
+  --focus-gray-1000: #000000;
+  --focus-blue-dark: #0A84FF;
+  --focus-blue-dark-text: #409CFF;
+  --focus-blue-light: #007AFF;
+  --focus-blue-light-strong: #0040DD;
+  --focus-green-dark: #30D158;
+  --focus-green-light: #34C759;
+  --focus-green-light-text: #248A3D;
+  --focus-indigo-dark: #5E5CE6;
+  --focus-indigo-dark-text: #7D7AFF;
+  --focus-indigo-light: #5856D6;
+  --focus-indigo-light-text: #3634A3;
+  --focus-red-dark: #FF453A;
+  --focus-red-light: #FF3B30;
+  --focus-orange-dark: #FF9F0A;
+  --focus-orange-light: #FF9500;
+  --focus-traffic-close: #FF5F57;
+  --focus-traffic-min: #FEBC2E;
+  --focus-traffic-zoom: #28C840;
+
+  /* Space */
+  --focus-space-0: 0px;
+  --focus-space-1: 4px;
+  --focus-space-2: 8px;
+  --focus-space-3: 12px;
+  --focus-space-4: 16px;
+  --focus-space-5: 20px;
+  --focus-space-6: 24px;
+  --focus-space-8: 32px;
+  --focus-space-12: 48px;
+
+  /* Radius */
+  --focus-radius-sm: 6px;
+  --focus-radius-md: 10px;
+  --focus-radius-lg: 12px;
+  --focus-radius-xl: 16px;
+  --focus-radius-2xl: 20px;
+  --focus-radius-full: 999px;
+
+  /* Blur */
+  --focus-blur-widget-pill: 24px;
+  --focus-blur-bar: 30px;
+  --focus-blur-sidebar: 40px;
+  --focus-blur-sheet: 44px;
+  --focus-blur-menu: 44px;
+
+  /* Motion: damping ratio (unitless) and response */
+  --focus-motion-default-damping: 1;
+  --focus-motion-default-response: 350ms;
+  --focus-motion-tab-damping: 1;
+  --focus-motion-tab-response: 300ms;
+  --focus-motion-view-damping: 1;
+  --focus-motion-view-response: 300ms;
+  --focus-motion-hover-damping: 1;
+  --focus-motion-hover-response: 320ms;
+  --focus-motion-move-damping: 1;
+  --focus-motion-move-response: 400ms;
+  --focus-motion-fling-damping: 0.8;
+  --focus-motion-fling-response: 400ms;
+  --focus-motion-sheet-damping: 0.8;
+  --focus-motion-sheet-response: 300ms;
+  --focus-motion-ring-damping: 1;
+  --focus-motion-ring-response: 500ms;
+
+  /* Type */
+  --focus-type-display-font-family: "SF Pro";
+  --focus-type-display-font-weight: 200;
+  --focus-type-display-font-size: 88px;
+  --focus-type-display-line-height: 88px;
+  --focus-type-display-letter-spacing: -0.022em;
+  --focus-type-h1-font-family: "SF Pro";
+  --focus-type-h1-font-weight: 700;
+  --focus-type-h1-font-size: 28px;
+  --focus-type-h1-line-height: 32px;
+  --focus-type-h1-letter-spacing: -0.021em;
+  --focus-type-h2-font-family: "SF Pro";
+  --focus-type-h2-font-weight: 700;
+  --focus-type-h2-font-size: 20px;
+  --focus-type-h2-line-height: 25px;
+  --focus-type-h2-letter-spacing: -0.017em;
+  --focus-type-h3-font-family: "SF Pro";
+  --focus-type-h3-font-weight: 700;
+  --focus-type-h3-font-size: 16px;
+  --focus-type-h3-line-height: 21px;
+  --focus-type-h3-letter-spacing: -0.011em;
+  --focus-type-body-font-family: "SF Pro";
+  --focus-type-body-font-weight: 500;
+  --focus-type-body-font-size: 14px;
+  --focus-type-body-line-height: 20px;
+  --focus-type-body-letter-spacing: -0.006em;
+  --focus-type-small-font-family: "SF Pro";
+  --focus-type-small-font-weight: 500;
+  --focus-type-small-font-size: 13px;
+  --focus-type-small-line-height: 18px;
+  --focus-type-small-letter-spacing: -0.003em;
+  --focus-type-caption-font-family: "SF Pro";
+  --focus-type-caption-font-weight: 700;
+  --focus-type-caption-font-size: 11px;
+  --focus-type-caption-line-height: 14px;
+  --focus-type-caption-letter-spacing: 0.06em;
+
+  /* Colour, pinned, both modes */
+  --focus-dark-bg-window: #1E1E1E;
+  --focus-dark-bg-secondary: #2C2C2E;
+  --focus-dark-bg-tertiary: #3A3A3C;
+  --focus-dark-bg-panel: #2C2C2E;
+  --focus-dark-bg-panel-raised: #3A3A3C;
+  --focus-dark-material-sidebar: #262628A0;
+  --focus-dark-material-bar: #1E1E1EB8;
+  --focus-dark-material-widget: #2C2C2EB8;
+  --focus-dark-material-sheet: #2C2C2ED1;
+  --focus-dark-material-scrim: #00000066;
+  --focus-dark-separator-default: #54545899;
+  --focus-dark-separator-strong: #545458E6;
+  --focus-dark-text-primary: #FFFFFF;
+  --focus-dark-text-secondary: #EBEBF599;
+  --focus-dark-text-tertiary: #98989D;
+  --focus-dark-accent-default: #0A84FF;
+  --focus-dark-accent-text: #409CFF;
+  --focus-dark-accent-soft: #0A84FF2E;
+  --focus-dark-break-default: #30D158;
+  --focus-dark-break-text: #30D158;
+  --focus-dark-long-default: #5E5CE6;
+  --focus-dark-long-text: #7D7AFF;
+  --focus-dark-status-destructive: #FF453A;
+  --focus-dark-status-warning: #FF9F0A;
+  --focus-dark-control-track: #7878805C;
+  --focus-dark-control-thumb: #FFFFFF;
+  --focus-light-bg-window: #FFFFFF;
+  --focus-light-bg-secondary: #F2F2F7;
+  --focus-light-bg-tertiary: #E5E5EA;
+  --focus-light-bg-panel: #F2F2F7;
+  --focus-light-bg-panel-raised: #FFFFFF;
+  --focus-light-material-sidebar: #E8E8EDA8;
+  --focus-light-material-bar: #FFFFFFC2;
+  --focus-light-material-widget: #F2F2F7C7;
+  --focus-light-material-sheet: #FFFFFFD9;
+  --focus-light-material-scrim: #0000002E;
+  --focus-light-separator-default: #3C3C432E;
+  --focus-light-separator-strong: #3C3C434A;
+  --focus-light-text-primary: #000000;
+  --focus-light-text-secondary: #3C3C4399;
+  --focus-light-text-tertiary: #8A8A8E;
+  --focus-light-accent-default: #007AFF;
+  --focus-light-accent-text: #007AFF;
+  --focus-light-accent-soft: #007AFF1F;
+  --focus-light-break-default: #34C759;
+  --focus-light-break-text: #248A3D;
+  --focus-light-long-default: #5856D6;
+  --focus-light-long-text: #3634A3;
+  --focus-light-status-destructive: #FF3B30;
+  --focus-light-status-warning: #FF9500;
+  --focus-light-control-track: #78788033;
+  --focus-light-control-thumb: #FFFFFF;
+
+  /* Colour, dark (default) */
+  --focus-bg-window: #1E1E1E;
+  --focus-bg-secondary: #2C2C2E;
+  --focus-bg-tertiary: #3A3A3C;
+  --focus-bg-panel: #2C2C2E;
+  --focus-bg-panel-raised: #3A3A3C;
+  --focus-material-sidebar: #262628A0;
+  --focus-material-bar: #1E1E1EB8;
+  --focus-material-widget: #2C2C2EB8;
+  --focus-material-sheet: #2C2C2ED1;
+  --focus-material-scrim: #00000066;
+  --focus-separator-default: #54545899;
+  --focus-separator-strong: #545458E6;
+  --focus-text-primary: #FFFFFF;
+  --focus-text-secondary: #EBEBF599;
+  --focus-text-tertiary: #98989D;
+  --focus-accent-default: #0A84FF;
+  --focus-accent-text: #409CFF;
+  --focus-accent-soft: #0A84FF2E;
+  --focus-break-default: #30D158;
+  --focus-break-text: #30D158;
+  --focus-long-default: #5E5CE6;
+  --focus-long-text: #7D7AFF;
+  --focus-status-destructive: #FF453A;
+  --focus-status-warning: #FF9F0A;
+  --focus-control-track: #7878805C;
+  --focus-control-thumb: #FFFFFF;
+}
+
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme]) {
+    color-scheme: light;
+  --focus-bg-window: #FFFFFF;
+  --focus-bg-secondary: #F2F2F7;
+  --focus-bg-tertiary: #E5E5EA;
+  --focus-bg-panel: #F2F2F7;
+  --focus-bg-panel-raised: #FFFFFF;
+  --focus-material-sidebar: #E8E8EDA8;
+  --focus-material-bar: #FFFFFFC2;
+  --focus-material-widget: #F2F2F7C7;
+  --focus-material-sheet: #FFFFFFD9;
+  --focus-material-scrim: #0000002E;
+  --focus-separator-default: #3C3C432E;
+  --focus-separator-strong: #3C3C434A;
+  --focus-text-primary: #000000;
+  --focus-text-secondary: #3C3C4399;
+  --focus-text-tertiary: #8A8A8E;
+  --focus-accent-default: #007AFF;
+  --focus-accent-text: #007AFF;
+  --focus-accent-soft: #007AFF1F;
+  --focus-break-default: #34C759;
+  --focus-break-text: #248A3D;
+  --focus-long-default: #5856D6;
+  --focus-long-text: #3634A3;
+  --focus-status-destructive: #FF3B30;
+  --focus-status-warning: #FF9500;
+  --focus-control-track: #78788033;
+  --focus-control-thumb: #FFFFFF;
+  }
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --focus-bg-window: #1E1E1E;
+  --focus-bg-secondary: #2C2C2E;
+  --focus-bg-tertiary: #3A3A3C;
+  --focus-bg-panel: #2C2C2E;
+  --focus-bg-panel-raised: #3A3A3C;
+  --focus-material-sidebar: #262628A0;
+  --focus-material-bar: #1E1E1EB8;
+  --focus-material-widget: #2C2C2EB8;
+  --focus-material-sheet: #2C2C2ED1;
+  --focus-material-scrim: #00000066;
+  --focus-separator-default: #54545899;
+  --focus-separator-strong: #545458E6;
+  --focus-text-primary: #FFFFFF;
+  --focus-text-secondary: #EBEBF599;
+  --focus-text-tertiary: #98989D;
+  --focus-accent-default: #0A84FF;
+  --focus-accent-text: #409CFF;
+  --focus-accent-soft: #0A84FF2E;
+  --focus-break-default: #30D158;
+  --focus-break-text: #30D158;
+  --focus-long-default: #5E5CE6;
+  --focus-long-text: #7D7AFF;
+  --focus-status-destructive: #FF453A;
+  --focus-status-warning: #FF9F0A;
+  --focus-control-track: #7878805C;
+  --focus-control-thumb: #FFFFFF;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+  --focus-bg-window: #FFFFFF;
+  --focus-bg-secondary: #F2F2F7;
+  --focus-bg-tertiary: #E5E5EA;
+  --focus-bg-panel: #F2F2F7;
+  --focus-bg-panel-raised: #FFFFFF;
+  --focus-material-sidebar: #E8E8EDA8;
+  --focus-material-bar: #FFFFFFC2;
+  --focus-material-widget: #F2F2F7C7;
+  --focus-material-sheet: #FFFFFFD9;
+  --focus-material-scrim: #0000002E;
+  --focus-separator-default: #3C3C432E;
+  --focus-separator-strong: #3C3C434A;
+  --focus-text-primary: #000000;
+  --focus-text-secondary: #3C3C4399;
+  --focus-text-tertiary: #8A8A8E;
+  --focus-accent-default: #007AFF;
+  --focus-accent-text: #007AFF;
+  --focus-accent-soft: #007AFF1F;
+  --focus-break-default: #34C759;
+  --focus-break-text: #248A3D;
+  --focus-long-default: #5856D6;
+  --focus-long-text: #3634A3;
+  --focus-status-destructive: #FF3B30;
+  --focus-status-warning: #FF9500;
+  --focus-control-track: #78788033;
+  --focus-control-thumb: #FFFFFF;
+}

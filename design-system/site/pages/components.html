@@ -1,0 +1,78 @@
+<p class="eyebrow">Components</p>
+<h1>Components</h1>
+<p class="lede">The controls the prototype is built from. They use the colour, radius, and type tokens. Press feedback starts on pointer-down.</p>
+<p class="muted">Filled buttons on this site use <code>#0040DD</code> so the white label clears WCAG AA in both themes. The product accent is <code>#0A84FF</code> in dark mode and <code>#007AFF</code> in light mode, on the <a href="colour.html">colour</a> page.</p>
+
+<h2>Buttons</h2>
+<div class="specimen">
+  <div class="cluster">
+    <button type="button" class="btn primary">Start focus</button>
+    <button type="button" class="btn ghost">Pop out widget</button>
+    <button type="button" class="btn quiet">Theme</button>
+  </div>
+  <div class="cluster">
+    <button type="button" class="icon-btn lg" aria-label="Pause">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M7 5h3.2v14H7V5zm6.8 0H17v14h-3.2V5z"/></svg>
+    </button>
+    <button type="button" class="icon-btn" aria-label="Restart">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3M4.5 4.5v4h4"/></svg>
+    </button>
+    <button type="button" class="icon-btn on" aria-label="Sounds on, Rain">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M8 16.5c-1.6 0-3-1.2-3-2.8 0-1.4 1-2.6 2.4-2.8C8 8.6 9.8 7 12 7c2.4 0 4.4 1.8 4.6 4.1 1.5.2 2.6 1.4 2.6 2.9 0 1.6-1.4 2.5-3 2.5"/><path fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" d="M9 18.5v2M12 18.5v2.5M15 18.5v2"/></svg>
+    </button>
+  </div>
+</div>
+
+<h2>Segmented control</h2>
+<p class="muted">The thumb uses the tab spring, damping 1, response 300ms. Click another segment while it is moving and it retargets.</p>
+<div class="seg" data-seg>
+  <span class="seg-thumb" aria-hidden="true"></span>
+  <button type="button" class="on">Focus <span class="m">25m</span></button>
+  <button type="button">Short break <span class="m">5m</span></button>
+  <button type="button">Long break <span class="m">15m</span></button>
+</div>
+
+<h2>Switches</h2>
+<div class="specimen stack">
+  <div class="switch-row">
+    <span id="auto-start-label">Auto-start next session</span>
+    <button type="button" class="switch" role="switch" aria-checked="true" aria-labelledby="auto-start-label"><span></span></button>
+  </div>
+  <div class="switch-row">
+    <span id="widget-label">Floating widget</span>
+    <button type="button" class="switch" role="switch" aria-checked="false" aria-labelledby="widget-label"><span></span></button>
+  </div>
+</div>
+
+<h2>Sliders</h2>
+<p class="muted">The fill and the label track the pointer the whole way. The thumb grows on press.</p>
+<div class="specimen stack">
+  <label class="slider-row">
+    <span>Rain</span>
+    <input type="range" min="0" max="100" value="60" aria-label="Rain volume">
+    <span class="num" data-range-value>60%</span>
+  </label>
+  <label class="slider-row">
+    <span>Fireplace</span>
+    <input type="range" min="0" max="100" value="35" aria-label="Fireplace volume">
+    <span class="num" data-range-value>35%</span>
+  </label>
+</div>
+
+<h2>Chips and a card</h2>
+<div class="cluster">
+  <span class="chip on">Rain <span class="num">60</span></span>
+  <span class="chip on">Fireplace <span class="num">35</span></span>
+  <span class="chip">Forest</span>
+</div>
+<article class="card today">
+  <span class="eyebrow">Today</span>
+  <div class="today-row"><strong class="num">1h 40m</strong><span class="muted">4 / 8 focused sessions</span></div>
+  <span class="meter" aria-hidden="true"><span style="width:50%"></span></span>
+</article>
+
+<h2>Window chrome</h2>
+<div class="chrome">
+  <span class="lights" aria-hidden="true"><i class="close"></i><i class="min"></i><i class="zoom"></i></span>
+  <span>Focus</span>
+</div>

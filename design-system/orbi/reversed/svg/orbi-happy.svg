@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<ellipse cx="256" cy="440" rx="112" ry="11" fill="#FFFFFF" opacity="0.16"/>
+<g transform="translate(0 0) translate(256 420) scale(1.000 1.000) translate(-256 -420)">
+<circle cx="256" cy="250" r="170" fill="#FFFFFF"/>
+<circle cx="256" cy="250" r="167.5" fill="none" stroke="#CFCBD6" stroke-width="5"/>
+<defs><clipPath id="w"><path d="M144 234 C144 213 194.1 196 256 196 C317.9 196 368 213 368 234 C368 249.5 317.9 262 256 262 C194.1 262 144 249.5 144 234Z"/></clipPath></defs><path d="M144 234 C144 213 194.1 196 256 196 C317.9 196 368 213 368 234 C368 249.5 317.9 262 256 262 C194.1 262 144 249.5 144 234Z" fill="#1B1220"/><g clip-path="url(#w)"><path d="M192 238 Q216 211.6 240 238" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/><path d="M272 238 Q296 211.6 320 238" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" fill="none"/></g>
+</g>
+<path d="M84 90.0 Q84 104.0 98 104.0 Q84 104.0 84 118.0 Q84 104.0 70 104.0 Q84 104.0 84 90.0 Z" fill="#FFFFFF"/>
+<path d="M430 68.0 Q430 86.0 448 86.0 Q430 86.0 430 104.0 Q430 86.0 412 86.0 Q430 86.0 430 68.0 Z" fill="#FFFFFF"/>
+<path d="M452 151.0 Q452 160.0 461 160.0 Q452 160.0 452 169.0 Q452 160.0 443 160.0 Q452 160.0 452 151.0 Z" fill="#FFFFFF"/>
+</svg>
